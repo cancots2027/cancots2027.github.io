@@ -3,3 +3,4 @@
 *.html
 .Rhistory
 .RData
+.Rproj.user

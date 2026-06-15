@@ -51,6 +51,7 @@ a:hover { color: var(--link-hover); }
 
 /* ── HEADER ────────────────────────────────────────────────── */
 header {
+  position: relative;
   background: #fff;
   border-bottom: 2px solid var(--navy);
 }
@@ -109,15 +110,31 @@ header {
 
 /* ── SKYLINE BANNER ────────────────────────────────────────── */
 .skyline-banner {
-  width: 100%;
-  height: 65px;
-  overflow: hidden;
-  margin-top: 10px;
+  position: relative;
+  background: #fff;
+  border-bottom: 2px solid var(--navy);
 }
-.skyline-banner svg {
+
+.skyline-banner {
+  position: relative;
   width: 100%;
-  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.skyline-banner img {
+  width: 60%;
+  height: auto;
+  object-fit: cover;
   display: block;
+  object-position: bottom;
+}
+
+nav.site-nav {
+  position: absolute;   /* was not previously absolute */
+  bottom: 0;
+  width: 100%;
 }
 
 /* ── NAV ───────────────────────────────────────────────────── */
