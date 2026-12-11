@@ -9,9 +9,11 @@ page-layout: custom
 <main class="content">
 ```
 
+## Local Information
+
 ## Venue
 
-All conference activities will be held at XXX
+All conference activities will be held at 700 University Ave, 9th and 10th floors
 
 ## Accommodation
 
@@ -52,7 +54,7 @@ Toronto offers world-class museums, restaurants, and attractions:
 <aside class="sidebar">
   <div class="sidebar-box">
     <h3>Venue</h3>
-    <p>[Venue Name]<br>[City], ON</p>
+    <p>700 University Ave, 9th and 10th floors <br> University of Toronto <br> Toronto, ON</p>
   </div>
 </aside>
 </div>

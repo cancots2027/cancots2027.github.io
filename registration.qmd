@@ -25,11 +25,11 @@ Details on registration fees and deadlines will be posted here when they are ava
 
 ## What's Included
 
-Registration includes access to all sessions, conference materials, coffee breaks, and lunches.
+Registration includes access to all sessions, conference materials, coffee breaks, and lunches. Dinners are not included with the conference.
 
-## Bursaries & Financial Support
+## Financial Support
 
-*Information on financial assistance will be posted here.*
+*Information on financial assistance for student attendees will be posted here.*
 
 
 
@@ -46,7 +46,7 @@ Registration includes access to all sessions, conference materials, coffee break
     <ul class="dates-list">
       <li><span class="date-label">Early bird deadline:</span> TBD</li>
       <li><span class="date-label">Regular deadline:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> 14–16 May 2027</li>
+      <li><span class="date-label">Conference:</span> 22–24 June 2027</li>
     </ul>
   </div>
 </aside>
