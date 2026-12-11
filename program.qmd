@@ -11,21 +11,59 @@ page-layout: custom
 
 ## Program Overview
 
-The CANCOTS 2027 program will include plenary talks, contributed paper sessions, poster sessions,
-and opportunities for informal discussion and networking. Details will be posted here as they
-become available.
-
-## Keynote Speakers
-
-*Keynote speaker announcements coming soon.*
+The CANCOTS 2027 program will include plenary talks, workshops, and time to work in groups towards concrete deliverables. There will also be lots of opportunities for informal discussion and networking. Details will be posted here as they become available.
 
 ## Schedule
 
-*The full conference schedule will be posted here closer to the conference date.*
+```{=html}
+<div class="schedule-day">
+  <h3>Tuesday, June 22, 2027</h3>
+  <div class="schedule-row">
+    <span class="schedule-time">Time TBA</span>
+    <span class="schedule-event">Conference program to be announced</span>
+  </div>
+</div>
 
-## Social Events
+<div class="schedule-day">
+  <h3>Wednesday, June 23, 2027</h3>
+  <div class="schedule-row">
+    <span class="schedule-time">Time TBA</span>
+    <span class="schedule-event">Conference program to be announced</span>
+  </div>
+</div>
 
-*Information on social events and excursions will be posted here.*
+<div class="schedule-day">
+  <h3>Thursday, June 24, 2027</h3>
+  <div class="schedule-row">
+    <span class="schedule-time">Time TBA</span>
+    <span class="schedule-event">Conference program to be announced</span>
+  </div>
+</div>
+```
+
+
+
+## Plenary Speakers
+
+```{=html}
+<div class="speaker">
+  <img src="assets/photos/rob-gould.jpg" alt="Rob Gould">
+  <div class="speaker-bio">
+    <h3>Rob Gould</h3>
+    <p class="speaker-affiliation">Teaching Professor, UCLA</p>
+    <p>[Short biography to come.]</p>
+  </div>
+</div>
+
+<div class="speaker">
+  <img src="assets/photos/alison-gibbs.jpg" alt="Alison Gibbs">
+  <div class="speaker-bio">
+    <h3>Alison Gibbs</h3>
+    <p class="speaker-affiliation">Professor, Teaching Stream, University of Toronto</p>
+    <p>[Short biography to come.]</p>
+  </div>
+</div>
+```
 
 ```{=html}
 </main>

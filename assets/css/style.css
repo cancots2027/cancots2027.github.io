@@ -310,3 +310,48 @@ footer.site-footer p { margin-bottom: 4px; }
   nav.site-nav a { font-size: 0.76rem; padding: 7px 9px; }
   .header-logo-box { font-size: 0.9rem; padding: 8px 10px; }
 }
+
+/* ── PROGRAM PAGE ──────────────────────────────────────────── */
+.schedule-day { margin-bottom: 8px; }
+.schedule-day h3 { margin-top: 18px; }
+.schedule-row {
+  display: flex;
+  gap: 24px;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+.schedule-time  { flex: 0 0 110px; font-weight: bold; color: var(--navy); }
+.schedule-event { font-weight: bold; }
+
+.speaker {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.speaker-photo {
+  flex: 0 0 160px;
+  width: 160px;
+  height: 200px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+.speaker-photo.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef3f8;
+  color: #889;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+.speaker > img { flex: 0 0 160px; width: 160px; height: 200px; object-fit: cover; border: 1px solid var(--border); }
+.speaker-bio h3 { margin-top: 0; }
+.speaker-affiliation { font-style: italic; color: #555; }
+
+@media (max-width: 600px) {
+  .speaker { flex-direction: column; }
+}
