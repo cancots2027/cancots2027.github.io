@@ -39,7 +39,7 @@ become available.
     <h3>Important Dates</h3>
     <ul class="dates-list">
       <li><span class="date-label">Schedule posted:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> 14–16 May 2027</li>
+      <li><span class="date-label">Conference:</span> June 22–24, 2027</li>
     </ul>
   </div>
 </aside>

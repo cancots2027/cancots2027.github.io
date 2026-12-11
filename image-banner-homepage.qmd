@@ -22,7 +22,7 @@ editor: visual
       <li><span class="date-label">Submission deadline:</span> TBD</li>
       <li><span class="date-label">Notification:</span> TBD</li>
       <li><span class="date-label">Registration opens:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> 14–16 May 2027</li>
+      <li><span class="date-label">Conference:</span> June 22–24, 2027</li>
     </ul>
   </div>
 

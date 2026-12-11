@@ -7,7 +7,7 @@ project:
 website:
   title: "CANCOTS 2027"
   site-url: "https://cancots2027.github.io"
-  description: "Canadian Conference on Teaching Statistics – 14–16 May 2027, Toronto, Canada"
+  description: "Canadian Conference on Teaching Statistics – June 22–24, 2027, Toronto, Canada"
 
   navbar: false   # We use a custom top nav in the template instead
 
@@ -21,7 +21,7 @@ website:
   # Open Graph / social preview
   open-graph:
     title: "CANCOTS 2027"
-    description: "Canadian Conference on Teaching Statistics – Toronto, May 2027"
+    description: "Canadian Conference on Teaching Statistics – Toronto, June 22–24, 2027"
 
 format:
   html:

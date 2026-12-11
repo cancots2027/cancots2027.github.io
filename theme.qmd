@@ -42,7 +42,7 @@ at all levels — primary, secondary, post-secondary, and professional.
 | Submission deadline | TBD |
 | Notification of acceptance | TBD |
 | Camera-ready copy due | TBD |
-| Conference | 14–16 May 2027 |
+| Conference | June 22–24, 2027 |
 
 ## Questions?
 
@@ -62,7 +62,7 @@ Contact the Program Committee at [cancots2027@example.com](mailto:cancots2027@ex
       <li><span class="date-label">Submissions open:</span> TBD</li>
       <li><span class="date-label">Deadline:</span> TBD</li>
       <li><span class="date-label">Notification:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> 14–16 May 2027</li>
+      <li><span class="date-label">Conference:</span> June 22–24, 2027</li>
     </ul>
   </div>
 </aside>
