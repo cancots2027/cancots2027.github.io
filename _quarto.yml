@@ -12,7 +12,7 @@ website:
   navbar: false   # We use a custom top nav in the template instead
 
   page-footer:
-    left: "For questions or comments, contact [cancots2027@example.com](mailto:cancots2027@example.com)"
+    left: "For questions or comments, contact [nathalie.moon@utoronto.ca](mailto:nathalie.moon@utoronto.ca)"
     right: "© 2027 CANCOTS 2027 Organizing Committee"
     background: "#1a3a5c"
 

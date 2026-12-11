@@ -27,7 +27,7 @@ page-layout: custom
 
 ## Contact
 
-For general inquiries: [cancots2027@example.com](mailto:cancots2027@example.com)
+For general inquiries: [nathalie.moon@utoronto.ca](mailto:nathalie.moon@utoronto.ca)
 
 ```{=html}
 </main>
