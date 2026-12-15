@@ -13,40 +13,47 @@ page-layout: custom
 
 ## Venue
 
-All conference activities will be held at 700 University Ave, 9th and 10th floors
+We look forward to welcoming you to CanCOTS 2027 at 700 University Avenue in the heart of Toronto!
+
+All conference activities will take place in this building, with most hosted by the University of Toronto’s Department of Statistical Sciences on the 9th floor. At least one activity will also take place at the Canadian Statistical Sciences Institute Ontario (CANSSI Ontario), conveniently located in the same building. The venue is centrally located and served by the subway system (Queen's Park station), and there are many attractions within walking distance including museums (Royal Ontario Museum, Art Gallery of Ontario), historical buildings (University College, Ontario Legislative Building), and vibrant neighbourhoods (Kensington Market, The Annex).
 
 ## Accommodation
 
-*Hotel block information and recommended accommodation will be posted here.*
+Attendees are invited to stay nearby. The conference has blocked off rooms for June 21-24, 2027 at competitive rates for that time of year. Note that these rooms are subject to availability and based on a first-come-first-served basis, so please book early to avoid disappointment.
+
+- **Chelsea Toronto** (33 Gerrard Street West, 0.85 km from conference venue)
+  - Hotel rooms are \$289+tax/night, not including breakfast.
+  - Each “Chelsea Room” guest room has a Queen, King or 2 Double Beds (and single or double occupancy is included at the conference rate).
+  - To book a room for CanCOTS 2027 at the Chelsea Toronto, visit this booking link.
+- **On campus option(s)** *coming soon*
+
+## Meals
+
+Lunch and break refreshments will be provided to in-person attendees on all three days of the conference (June 22-24) at the conference venue (included in registration fees).
+
+For other meals you are invited to explore Toronto’s booming and diverse food scene, offering authentic cuisines from around the world as well as innovative fusion cooking. There are many restaurants for you to try around the venue based on your tastes, and you can find out more at [this website](https://www.destinationtoronto.com/).
 
 ## Getting to Toronto
 
 ### By Air
 
-Toronto is served by **Toronto Pearson International Airport (YYZ)**, the largest airport in Canada,
-with connections from across North America and internationally. Billy Bishop Toronto City Airport
-(YTZ) also serves select domestic and US routes.
+Toronto is served by two airports:
+
+- **Toronto Pearson International Airport (YYZ)**: This is the largest airport in Canada, with connections from across North America and internationally. The conference venue is approximately 30km away from this airport. The [Union Pearson Express (UP Express)](https://www.torontopearson.com/en/transportation-and-parking/up-express) train is a convenient alternative to taxis and Ubers, providing easy access from the airport to downtown Toronto and the city's [subway system (TTC)](https://www.ttc.ca/trip-planner).
+
+- **Billy Bishop Toronto City Airport (YTZ)**: This is a smaller airport located near downtown Toronto on Toronto Island, that offers flights to/from select destinations in Canada and the US. There is regular [shuttle service](https://www.billybishopairport.com/to-from/shuttle/) from Billy Bishop airport to Union Station and the city's [subway system (TTC)](https://www.ttc.ca/trip-planner).
 
 ### By Train
 
-Via Rail serves Toronto's **Union Station**, with connections from Montreal, Ottawa, Québec City,
-Windsor, and Niagara Falls.
+[VIA Rail](https://www.viarail.ca/en) provides train service between Toronto’s Union Station and destinations across Ontario, Québec, and the rest of Canada, offering an alternative to air travel. 
 
 ## Getting Around Toronto
 
-Toronto has an extensive transit system operated by the **TTC (Toronto Transit Commission)**,
-including subway, streetcar, and bus routes. The PRESTO card is the easiest way to pay for transit.
+Toronto has an extensive transit system operated by the [TTC (Toronto Transit Commission)](https://www.ttc.ca/), including subway, streetcar, and bus routes. You can pay your fare by tapping a credit card (or a phone with a mobile wallet) at the reader, or with a PRESTO card. 
 
 ## Things to Do in Toronto
 
-Toronto offers world-class museums, restaurants, and attractions:
-
-- **CN Tower** — iconic Toronto landmark and observation tower
-- **Royal Ontario Museum** — art, culture, and natural history
-- **Art Gallery of Ontario** — one of Canada's largest art museums
-- **Kensington Market** — eclectic neighbourhood with food, shops, and street art
-- **St. Lawrence Market** — historic market with local vendors
-- **Toronto Islands** — ferry ride to parks and beaches with city views
+There is so much to do and see in Toronto, with its bustling cultural life and delicious food scene! You are invited to check out [this website](https://www.destinationtoronto.com/) to find out more about what the city has to offer. 
 
 ```{=html}
 </main>
