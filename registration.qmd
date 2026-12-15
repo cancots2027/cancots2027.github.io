@@ -11,36 +11,56 @@ page-layout: custom
 
 ## Registration
 
-*Registration for CanCOTS 2027 will open in early 2027*
+*Registration for CanCOTS 2027 will open in early 2027.*
 
-Details on registration fees and deadlines will be posted here when they are available.
+Fees depend on your registration category and on when you register, so register early to get the lowest rate. See the Important Dates box for all deadlines.
 
-## Registration Categories
+## Registration Fees
 
-| Category | Early Bird | Regular |
-|----------|-----------|---------|
-| Faculty | TBD | TBD |
-| Student | TBD | TBD |
+Registration includes access to all conference sessions and materials, plus coffee breaks and lunches on all three days. Dinners are not included. The reduced fee is available to students, postdocs, and retirees.
 
-
-## What's Included
-
-Registration includes access to all sessions, conference materials, coffee breaks, and lunches. Dinners are not included with the conference.
+```{=html}
+<table class="fee-table">
+  <thead>
+    <tr>
+      <th scope="col"></th>
+      <th scope="col">Early Bird<br>Until Feb 28</th>
+      <th scope="col">Standard<br>March 1 - May 15</th>
+      <th scope="col">Late<br>May 16 - June 22</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Regular</th>
+      <td>$150</td>
+      <td>$200</td>
+      <td>$300</td>
+    </tr>
+    <tr>
+      <th scope="row">Reduced Fees (Students, Postdocs, Retirees)</th>
+      <td>$75</td>
+      <td>$100</td>
+      <td>$200</td>
+    </tr>
+  </tbody>
+</table>
+```
 
 ## Financial Support
 
-*Information on financial assistance for student attendees will be posted here.*
+Limited travel support is available to help attendees join us in Toronto.
 
+Because funds are limited, we ask that you tell us about other sources of funding you have already explored, such as your department, institution, or research grants, if applicable
 
+To request travel support, please complete the request form by **May 15, 2027**. Requests received after the deadline cannot be considered.
+
+<!-- Replace FORM-URL below with the link to the travel support request form. -->
+**[Request travel support (form link coming soon)](FORM-URL)**
 
 ```{=html}
 </main>
 
 <aside class="sidebar">
-  <div class="sidebar-box news">
-    <h3>News</h3>
-    <p>Registration opens [Month Year].</p>
-  </div>
   {{< include _partials/important-dates.html >}}
 </aside>
 </div>

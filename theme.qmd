@@ -52,10 +52,6 @@ Contact the Program Committee at [nathalie.moon@utoronto.ca](mailto:nathalie.moo
 </main>
 
 <aside class="sidebar">
-  <div class="sidebar-box news">
-    <h3>News</h3>
-    <p>Submission details coming soon.</p>
-  </div>
   {{< include _partials/important-dates.html >}}
 </aside>
 </div>

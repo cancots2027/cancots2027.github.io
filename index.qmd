@@ -51,10 +51,6 @@ We gratefully acknowledge the support and sponsorship of the following organizat
 
 <aside class="sidebar">
 
-  <div class="sidebar-box news">
-    <h3>News</h3>
-    <p>Stay tuned for conference announcements and updates.</p>
-  </div>
 
   {{< include _partials/important-dates.html >}}
 

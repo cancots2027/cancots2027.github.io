@@ -355,3 +355,43 @@ footer.site-footer p { margin-bottom: 4px; }
 @media (max-width: 600px) {
   .speaker { flex-direction: column; }
 }
+
+/* ── REGISTRATION FEE TABLE ────────────────────────────────── */
+main.content table.fee-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  border: 1px solid #b8c6d6;
+}
+main.content table.fee-table th,
+main.content table.fee-table td {
+  border: 1px solid #b8c6d6;
+  padding: 10px 14px;
+  vertical-align: middle;
+  color: var(--text);
+}
+/* Column headers */
+main.content table.fee-table thead th {
+  background: #dce7f3;
+  color: var(--navy);
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.4;
+  border-bottom: 2px solid var(--navy);
+}
+/* Row headers */
+main.content table.fee-table tbody th {
+  color: var(--navy);
+  font-weight: bold;
+  text-align: left;
+}
+main.content table.fee-table tbody td {
+  text-align: center;
+}
+/* Banded rows */
+main.content table.fee-table tbody tr:nth-child(odd) th,
+main.content table.fee-table tbody tr:nth-child(odd) td { background: #fff; }
+main.content table.fee-table tbody tr:nth-child(even) th,
+main.content table.fee-table tbody tr:nth-child(even) td { background: #f0f5fa; }
