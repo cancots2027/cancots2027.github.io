@@ -1,6 +1,6 @@
-# CANCOTS 2027 – Conference Website
+# CanCOTS 2027 – Conference Website
 
-Quarto website for the CANCOTS 2027 conference, deployed at **https://cancots2027.github.io**.
+Quarto website for the CanCOTS 2027 conference, deployed at **https://cancots2027.github.io**.
 
 ---
 
@@ -87,7 +87,7 @@ cancots2027.github.io/
 
 **Conference details** (name, dates, location):
 Search-and-replace across all `.qmd` files and `_includes/header.html`:
-- `CANCOTS 2027` → your conference name/acronym
+- `CanCOTS 2027` → your conference name/acronym
 - `14–16 May 2027` → your dates
 - `Toronto, Canada` → your city
 

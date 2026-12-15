@@ -1,6 +1,6 @@
 ---
 title: "Local Info"
-pagetitle: "Local Info – CANCOTS 2027"
+pagetitle: "Local Info – CanCOTS 2027"
 page-layout: custom
 ---
 

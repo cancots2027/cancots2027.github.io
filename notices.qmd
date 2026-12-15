@@ -1,6 +1,6 @@
 ---
 title: "Notices"
-pagetitle: "Notices – CANCOTS 2027"
+pagetitle: "Notices – CanCOTS 2027"
 page-layout: custom
 ---
 

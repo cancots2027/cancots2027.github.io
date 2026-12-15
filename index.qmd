@@ -1,6 +1,6 @@
 ---
-title: "CANCOTS 2027"
-pagetitle: "CANCOTS 2027 – Home"
+title: "CanCOTS 2027"
+pagetitle: "CanCOTS 2027 – Home"
 page-layout: custom
 ---
 

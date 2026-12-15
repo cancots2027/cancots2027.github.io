@@ -1,6 +1,6 @@
 ---
 title: "About"
-pagetitle: "About – CANCOTS 2027"
+pagetitle: "About – CanCOTS 2027"
 page-layout: custom
 ---
 
@@ -9,9 +9,9 @@ page-layout: custom
 <main class="content">
 ```
 
-## About CANCOTS
+## About CanCOTS
 
-[Describe the history and purpose of the CANCOTS conference series here.]
+[Describe the history and purpose of the CanCOTS conference series here.]
 
 ## Organizing Committee
 

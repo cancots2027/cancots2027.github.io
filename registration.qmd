@@ -1,6 +1,6 @@
 ---
 title: "Registration"
-pagetitle: "Registration – CANCOTS 2027"
+pagetitle: "Registration – CanCOTS 2027"
 page-layout: custom
 ---
 
@@ -11,7 +11,7 @@ page-layout: custom
 
 ## Registration
 
-*Registration for CANCOTS 2027 will open in early 2027*
+*Registration for CanCOTS 2027 will open in early 2027*
 
 Details on registration fees and deadlines will be posted here when they are available.
 

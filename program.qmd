@@ -1,6 +1,6 @@
 ---
 title: "Program"
-pagetitle: "Program – CANCOTS 2027"
+pagetitle: "Program – CanCOTS 2027"
 page-layout: custom
 ---
 
@@ -11,7 +11,7 @@ page-layout: custom
 
 ## Program Overview
 
-The CANCOTS 2027 program will include plenary talks, workshops, and time to work in groups towards concrete deliverables. There will also be lots of opportunities for informal discussion and networking. Details will be posted here as they become available.
+The CanCOTS 2027 program will include plenary talks, workshops, and time to work in groups towards concrete deliverables. There will also be lots of opportunities for informal discussion and networking. Details will be posted here as they become available.
 
 ## Schedule
 

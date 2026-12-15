@@ -1,6 +1,6 @@
 ---
 title: "Theme & Papers"
-pagetitle: "Theme & Papers – CANCOTS 2027"
+pagetitle: "Theme & Papers – CanCOTS 2027"
 page-layout: custom
 ---
 

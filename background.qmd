@@ -20,4 +20,4 @@ A total of twelve ICOTS have been held, every four years since 1982, and a numbe
 
 have also been held.
 
-The first edition of CANCOTS was held in Montreal in 2025 (https://cancots.netlify.app/)
+The first edition of CanCOTS was held in Montreal in 2025 (https://cancots.netlify.app/)

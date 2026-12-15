@@ -5,7 +5,7 @@ project:
     - "*.qmd"
 
 website:
-  title: "CANCOTS 2027"
+  title: "CanCOTS 2027"
   site-url: "https://cancots2027.github.io"
   description: "Canadian Conference on Teaching Statistics – June 22–24, 2027, Toronto, Canada"
 
@@ -13,14 +13,14 @@ website:
 
   page-footer:
     left: "For questions or comments, contact [nathalie.moon@utoronto.ca](mailto:nathalie.moon@utoronto.ca)"
-    right: "© 2027 CANCOTS 2027 Organizing Committee"
+    right: "© 2027 CanCOTS 2027 Organizing Committee"
     background: "#1a3a5c"
 
   sidebar: false
 
   # Open Graph / social preview
   open-graph:
-    title: "CANCOTS 2027"
+    title: "CanCOTS 2027"
     description: "Canadian Conference on Teaching Statistics – Toronto, June 22–24, 2027"
 
 format:
