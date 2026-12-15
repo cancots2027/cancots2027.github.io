@@ -56,15 +56,7 @@ Contact the Program Committee at [nathalie.moon@utoronto.ca](mailto:nathalie.moo
     <h3>News</h3>
     <p>Submission details coming soon.</p>
   </div>
-  <div class="sidebar-box">
-    <h3>Important Dates</h3>
-    <ul class="dates-list">
-      <li><span class="date-label">Submissions open:</span> TBD</li>
-      <li><span class="date-label">Deadline:</span> TBD</li>
-      <li><span class="date-label">Notification:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> June 22–24, 2027</li>
-    </ul>
-  </div>
+  {{< include _partials/important-dates.html >}}
 </aside>
 </div>
 ```

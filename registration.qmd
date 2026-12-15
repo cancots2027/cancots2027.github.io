@@ -41,14 +41,7 @@ Registration includes access to all sessions, conference materials, coffee break
     <h3>News</h3>
     <p>Registration opens [Month Year].</p>
   </div>
-  <div class="sidebar-box">
-    <h3>Important Dates</h3>
-    <ul class="dates-list">
-      <li><span class="date-label">Early bird deadline:</span> TBD</li>
-      <li><span class="date-label">Regular deadline:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> June 22–24, 2027</li>
-    </ul>
-  </div>
+  {{< include _partials/important-dates.html >}}
 </aside>
 </div>
 ```

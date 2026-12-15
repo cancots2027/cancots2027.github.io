@@ -43,14 +43,7 @@ We gratefully acknowledge the support and sponsorship of the following organizat
     <p>Stay tuned for conference announcements and updates.</p>
   </div>
 
-  <div class="sidebar-box">
-    <h3>Important Dates</h3>
-    <ul class="dates-list">
-      <li><span class="date-label">Registration opens:</span> TBD</li>
-      <li><span class="date-label">Registration closes:</span> TBD</li>
-      <li><span class="date-label">Conference:</span> June 22-24, 2027</li>
-    </ul>
-  </div>
+  {{< include _partials/important-dates.html >}}
 
   <div class="sidebar-box">
     <h3>Local Attractions</h3>
