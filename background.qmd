@@ -9,18 +9,19 @@ page-layout: custom
 <main class="content">
 ```
 
-“Conferences On Teaching Statistics” (COTS) have a long and rich history, starting from the earliest such international conferences (International Conference on Teaching Statistics – ICOTS) in 1982 (Sheffield, UK) and 1986 (Victoria, Canada). 
-A total of twelve ICOTS have been held, every four years since 1982, and a number of regional versions, including
+“Conference On Teaching Statistics” (COTS) events have a long and rich history, starting from the first International Conference on Teaching Statistics (ICOTS) in 1982 (Sheffield, UK) and then in 1986 (Victoria, Canada). A total of twelve ICOTS have been held, every four years since 1982, and a number of regional statistics education conferences have emerged since, including the following:
 
-- OZCOTS (Australia and NZ),
-- USCOTS (United States),
-- eCOTS,
-- UKCOTS (United Kingdom),
-- CFIES (France, Belgium)
+- OZCOTS (Australian Conference on Teaching Statistics) - Organized by an independent committee in conjunction with the Australian Statistical Conference. Focuses on innovations, research, and best practices in statistics and data science education.
 
-have also been held.
+- USCOTS (United States Conference on Teaching Statistics) - Organized by the Consortium for the Advancement of Undergraduate Statistics Education (CAUSE). A biennial conference focused on improving statistics and data science education through innovative teaching practices and educational research.
 
-The first edition of CanCOTS was held in Montreal in 2025 (https://cancots.netlify.app/)
+- eCOTS (Electronic Conference on Teaching Statistics) - Organized by the Consortium for the Advancement of Undergraduate Statistics Education (CAUSE) in the US. A biennial online conference with international participation that shares innovations, research, and resources for teaching statistics and data science in non-USCOTS years.
+
+- UKCOTS (UK Conference on Teaching Statistics) - Organized by a conference committee with support from the Royal Statistical Society (RSS) and focuses on teaching innovations, curriculum development, and pedagogical research, particularly in higher education.
+
+- CFIES (Colloque Francophone International sur l'Enseignement de la Statistique) - Organized by the Société Française de Statistique (SFdS) with host countries rotating between France and Belgium. A French-language conference addressing statistics education, pedagogical research, and teaching innovations across educational levels.
+
+The first Canadian Conference on Teaching Statistics (CanCOTS) was held at HEC Montréal as a successful unconference-style event, designed around a model of collaborative working groups (see [https://cancots.netlify.app/en/](https://cancots.netlify.app/en/)).
 
 ```{=html}
 </main>
