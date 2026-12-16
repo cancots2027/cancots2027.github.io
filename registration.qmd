@@ -31,7 +31,7 @@ Registration includes access to all conference sessions and materials, plus coff
   </thead>
   <tbody>
     <tr>
-      <th scope="row">Regular</th>
+      <th scope="row">Regular Fees</th>
       <td>$150</td>
       <td>$200</td>
       <td>$300</td>
