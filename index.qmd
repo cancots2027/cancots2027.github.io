@@ -39,8 +39,8 @@ We gratefully acknowledge the support and sponsorship of the following organizat
 
 - [Department of Statistical Sciences, University of Toronto](https://www.statistics.utoronto.ca/)
 - [CANSSI Ontario](https://canssiontario.utoronto.ca/)
-- [Faculty of Arts and Science, University of Toronto](https://www.artsci.utoronto.ca/)
-- [Statistical Society of Canada - Statistics Education Section](https://ssc.ca/en/about/sections-regions/statistical-education)
+- [Faculty of Arts & Science, University of Toronto](https://www.artsci.utoronto.ca/)
+- [Statistical Society of Canada - Statistical Education Section](https://ssc.ca/en/about/sections-regions/statistical-education)
 - [Centre de Recherche Mathématiques](https://www.crmath.ca)
 - [Centre for Teaching Support and Innovation, University of Toronto](https://teaching.utoronto.ca/)
 

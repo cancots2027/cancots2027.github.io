@@ -60,7 +60,7 @@ The CanCOTS 2027 program will include plenary talks, workshops, and time to work
   <div class="speaker-bio">
     <h3>Alison Gibbs</h3>
     <p class="speaker-affiliation">Professor, Teaching Stream, University of Toronto</p>
-    <p>[Short biography to come.]</p>
+    <p>Alison Gibbs is a Professor, Teaching Stream in the Department of Statistical Sciences at the University of Toronto where she served as Director of the Centre for Teaching Support &amp; Innovation from 2020 through 2025. Her research and pedagogy interests have included data science in schools, flipped classrooms, statistics curriculum development, and developing professional identity and adaptive expertise. She is the recipient of multiple awards for teaching and educational leadership including a 3M National Teaching Fellowship and the inaugural Statistical Society of Canada Distinguished Educator Award. She is currently president-elect of the International Association for Statistical Education.</p>
   </div>
 </div>
 ```
